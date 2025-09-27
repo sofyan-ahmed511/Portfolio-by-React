@@ -1,0 +1,239 @@
+body {
+  scroll-behavior: smooth;
+  background-image: repeating-linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.1) 0,
+      rgba(0, 0, 0, 0.1) 1px,
+      transparent 1px,
+      transparent 20px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(0, 0, 0, 0.1) 0,
+      rgba(0, 0, 0, 0.1) 1px,
+      transparent 1px,
+      transparent 20px
+    );
+  background-size: 40px 40px;
+}
+.header {
+  height: 100vh;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+.custom-text-pressure {
+  display: flex;
+  align-items: center;
+  height: 90vh;
+}
+.container-abut {
+  display: flex;
+  justify-content: space-between;
+  text-align: start;
+  align-items: center;
+  width: 90%;
+  height: 90vh;
+  margin: 0 auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.container-abut {
+  display: flex;
+  justify-content: space-between;
+  text-align: start;
+  align-items: center;
+  width: 90%;
+  height: 90vh;
+  margin: 0 auto;
+}
+
+.about-section {
+  display: flex;
+  flex-direction: column;
+  margin-top: 100px;
+}
+.about-section > p {
+  font-size: 2rem;
+  line-height: 1.6;
+  max-width: 600px;
+}
+.custom-rotating-text {
+  font-size: 4.5rem;
+  font-weight: 900;
+  background: #61dafb;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+}
+.rotating-text-container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  height: 100%;
+  gap: 0 10px;
+  flex-wrap: wrap;
+  flex-grow: 1;
+}
+.rotating-text-container > h2 {
+  font-size: 4.5rem;
+  font-weight: 800;
+}
+.custom-card-swap {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  width: 100px;
+}
+.img-card {
+  width: 600px;
+  height: 400px;
+  margin: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.img-card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* ✅ تعديل: في الشاشات الصغيرة نخليها عمود */
+@media (max-width: 768px) {
+  .container-abut {
+    flex-direction: column;
+    height: auto; /* عشان مايحصلش مشاكل في الموبايل */
+    gap: 20px; /* مسافة بين العناصر */
+  }
+
+  .about-section {
+    text-align: center;
+    align-items: center;
+  }
+  .containar-CardSwap {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+  }
+}
+@media (min-width: 769px) and (max-width: 1600px) {
+  .container-abut {
+    flex-direction: column;
+    height: auto; /* عشان مايحصلش مشاكل في الموبايل */
+    /* مسافة بين العناصر */
+  }
+
+  .about-section {
+    text-align: center;
+    align-items: center;
+  }
+  .containar-CardSwap {
+    position: absolute;
+    margin-right: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    height: auto;
+    width: 100vw;
+  }
+}
+.scroll-float-text {
+  display: flex;
+  margin: 110px auto;
+  font-size: clamp(1.6rem, 8vw, 10rem);
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.5;
+}
+.skills-section {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100vh;
+}
+.flowing-menu-section {
+  margin-top: 100px;
+  margin-bottom: 50px;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100vh;
+}
+
+/* للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .flowing-menu-section {
+    height: auto;           /* يخلي الطول حسب المحتوى */
+    margin-top: 600px;  
+    width: 100%;     /* مسافة أصغر بينه وبين اللي قبله */
+    margin-bottom: 40px;    /* مسافة من اللي بعده */
+  }
+  .skills-section {
+  width: 100%;
+}
+.FlowingMenu {
+  width: 100%;
+  height: 500px;
+}
+}
+@media (min-width: 769px) and (max-width: 1300px) {
+  .flowing-menu-section {
+    height: auto;           /* يخلي الطول حسب المحتوى */
+    margin-top: 300px;  
+    width: 100%;     /* مسافة أصغر بينه وبين اللي قبله */
+    margin-bottom: 40px;    /* مسافة من اللي بعده */
+  }
+  .skills-section {
+  width: 100%;
+}
+.FlowingMenu {
+  width: 100%;
+  height: 500px;
+}
+}
